@@ -1,54 +1,51 @@
-<p align="right"><b>English</b> · <a href="https://github.com/MSiWPsP/MSiWPsP/blob/main/README.zh-CN.md">简体中文</a></p>
+<p align="right"><b>简体中文</b> · <a href="https://github.com/MSiWPsP/MSiWPsP/blob/main/README.en.md">English</a></p>
 
-<img width="100%" src="./assets/ink-en.jpg" alt="许城 · Nanjing Institute of Technology · Software Engineering · Java Backend &amp; AI Engineering">
+<img width="100%" src="./assets/ink-zh.jpg" alt="许城 · 南京工程学院 · 软件工程 · Java Backend &amp; AI Engineering">
 
-## Selected projects
+## 代表项目
 
 ### [AI Career · 智职星 ↗](https://github.com/MSiWPsP/ai-career)
 
-A career planning and mock interview platform for students. Before a knowledge-based answer reaches the student, the backend checks each cited passage against the retrieved text.
+给学生做职业规划和模拟面试。回答涉及知识库时，后端会逐条核对引用的原文和片段编号，让学生能顺着每条建议找到依据。
 
 <sub>Spring AI　·　pgvector　·　SSE　·　Docker</sub>
 
-![Question → Retrieval → Source check → Citations](./assets/flow-en.svg)
+![用户提问 → 检索片段 → 核验原文 → 展示出处](./assets/flow-zh.svg)
 
 **[Xu-Agent ↗](https://github.com/MSiWPsP/Xu-Agent)**  
-A ReAct agent that decides which tool to call next based on the previous result.  
+让智能体读取上一步的执行结果，再决定下一步调用哪个工具。  
 <sub>Java 21 · Spring AI · MCP · Tool Calling</sub>
 
-**[ZZYL · 中州养老 ↗](https://github.com/MSiWPsP/zzyl-backend)**　[Frontend ↗](https://github.com/MSiWPsP/zzyl-frontend)  
-Nursing workflows, device monitoring and AI-assisted assessments in one system.  
+**[ZZYL · 中州养老 ↗](https://github.com/MSiWPsP/zzyl-backend)**　[前端 ↗](https://github.com/MSiWPsP/zzyl-frontend)  
+在同一套养老管理系统中处理护理业务、设备监测和 AI 辅助评估。  
 <sub>Spring Security · MyBatis-Plus · Vue 3 · Jenkins · ELK</sub>
 
 **[XCDianPing ↗](https://github.com/MSiWPsP/XCDianPing)**  
-Explores how to rebuild a popular shop’s cache and prevent duplicate flash sale orders.  
+用互斥重建与逻辑过期处理热点缓存失效，用 Lua 原子校验限制秒杀重复下单。  
 <sub>Redis · Lua · Spring Boot · MySQL</sub>
 
 **[Sky Take Out ↗](https://github.com/MSiWPsP/sky-take-out)**  
-Connects WeChat ordering with live alerts for new orders and customer reminders.  
+从微信登录到订单处理，通过 WebSocket 向商家实时推送新订单和催单提醒。  
 <sub>Spring Boot · MyBatis · WebSocket · JWT</sub>
 
-## Tech stack
+## 技术栈
 
-**Languages**　Java / Python / C / JavaScript / TypeScript / SQL / Lua
+<p align="center">
+<img src="./assets/stack-zh-0.svg" width="358" alt="编程语言 · Java, Python, C, JavaScript, TypeScript, SQL, Lua">
+<img src="./assets/stack-zh-1.svg" width="358" alt="后端开发 · Spring Boot, Spring MVC, Spring Security, MyBatis, MyBatis-Plus, JWT, WebSocket, SSE">
+<img src="./assets/stack-zh-2.svg" width="358" alt="AI 应用 · Spring AI, LangChain4j, RAG, MCP, ReAct, Tool Calling, Prompt Engineering, Embeddings, pgvector">
+<img src="./assets/stack-zh-3.svg" width="358" alt="数据与服务 · MySQL, PostgreSQL, Redis, Nginx, OpenResty">
+<img src="./assets/stack-zh-4.svg" width="358" alt="前端开发 · Vue 3, Vite, Pinia, Element Plus, Axios, HTML5, CSS3">
+<img src="./assets/stack-zh-5.svg" width="358" alt="工程与工具 · Linux, Docker, Docker Compose, Git, GitHub, Maven, Jenkins, ELK, JMeter, IntelliJ IDEA">
+</p>
 
-**Backend**　Spring Boot / Spring MVC / Spring Security / MyBatis / MyBatis-Plus / JWT / WebSocket / SSE
+## 竞赛与证书
 
-**AI engineering**　Spring AI / LangChain4j / RAG / MCP / ReAct / Tool Calling / Prompt Engineering / Embeddings / pgvector
+**蓝桥杯** · 省级二等奖  
+**CET-6** · 全国大学英语六级
 
-**Data & servers**　MySQL / PostgreSQL / Redis / Nginx / OpenResty
+## GitHub 活动
 
-**Frontend**　Vue 3 / Vite / Pinia / Element Plus / Axios / HTML5 / CSS3
+![近一年贡献、连续贡献天数与项目语言分布](./assets/stats-cn.svg)
 
-**DevOps & tools**　Linux / Docker / Docker Compose / Git / GitHub / Maven / Jenkins / ELK / JMeter / IntelliJ IDEA
-
-## Honors & certifications
-
-**Lanqiao Cup** · Provincial Second Prize  
-**CET-6** · College English Test, Band 6
-
-## GitHub activity
-
-![Contributions, streaks and project languages](./assets/stats-en.svg)
-
-![Contribution calendar](./assets/activity.svg)
+![贡献日历](./assets/activity.svg)

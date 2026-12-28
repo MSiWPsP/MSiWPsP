@@ -1,4 +1,4 @@
-<p align="right"><a href="https://github.com/MSiWPsP">English</a> · <b>简体中文</b></p>
+<p align="right"><b>简体中文</b> · <a href="https://github.com/MSiWPsP/MSiWPsP/blob/main/README.en.md">English</a></p>
 
 <img width="100%" src="./assets/ink-zh.jpg" alt="许城 · 南京工程学院 · 软件工程 · Java Backend &amp; AI Engineering">
 
@@ -30,17 +30,14 @@
 
 ## 技术栈
 
-**编程语言**　Java / Python / C / JavaScript / TypeScript / SQL / Lua
-
-**后端开发**　Spring Boot / Spring MVC / Spring Security / MyBatis / MyBatis-Plus / JWT / WebSocket / SSE
-
-**AI 应用**　Spring AI / LangChain4j / RAG / MCP / ReAct / Tool Calling / Prompt Engineering / Embeddings / pgvector
-
-**数据与服务**　MySQL / PostgreSQL / Redis / Nginx / OpenResty
-
-**前端开发**　Vue 3 / Vite / Pinia / Element Plus / Axios / HTML5 / CSS3
-
-**工程与工具**　Linux / Docker / Docker Compose / Git / GitHub / Maven / Jenkins / ELK / JMeter / IntelliJ IDEA
+<p align="center">
+<img src="./assets/stack-zh-0.svg" width="358" alt="编程语言 · Java, Python, C, JavaScript, TypeScript, SQL, Lua">
+<img src="./assets/stack-zh-1.svg" width="358" alt="后端开发 · Spring Boot, Spring MVC, Spring Security, MyBatis, MyBatis-Plus, JWT, WebSocket, SSE">
+<img src="./assets/stack-zh-2.svg" width="358" alt="AI 应用 · Spring AI, LangChain4j, RAG, MCP, ReAct, Tool Calling, Prompt Engineering, Embeddings, pgvector">
+<img src="./assets/stack-zh-3.svg" width="358" alt="数据与服务 · MySQL, PostgreSQL, Redis, Nginx, OpenResty">
+<img src="./assets/stack-zh-4.svg" width="358" alt="前端开发 · Vue 3, Vite, Pinia, Element Plus, Axios, HTML5, CSS3">
+<img src="./assets/stack-zh-5.svg" width="358" alt="工程与工具 · Linux, Docker, Docker Compose, Git, GitHub, Maven, Jenkins, ELK, JMeter, IntelliJ IDEA">
+</p>
 
 ## 竞赛与证书
 
