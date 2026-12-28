@@ -39,7 +39,7 @@ for cn in [False,True]:
     s+=f'<text x="18" y="29">{a}</text><text x="18" y="71" style="font:bold 32px sans-serif">{sum(values):,}</text><text x="18" y="107" style="font-size:14px">{b} {run}{unit}  ·  {c} {best}{unit}</text><text x="373" y="29">{d}</text>'
     x=373
     for i,(name,n) in enumerate(items):
-        color=['#dc8f50','#37b789','#539bf5','#b08be3','#8995a5'][i]
+        color=['#bd3922','#72675c','#938a7c','#c4bfb2','#b49b8e'][i]
         w=n/total*448
         tx=374+i%3*151
         ty=78+i//3*26
@@ -52,10 +52,10 @@ pad=(datetime.date.fromisoformat(sorted(days)[-365]).weekday()+1)%7
 pts=[]
 for i,v in enumerate(values):
     x,y=divmod(pad+i,7)
-    color=['#8492a433','#116329','#1a7f37','#2da44e','#56d364'][min(4,v.bit_length())]
+    color=['#98877533','#f4c7b3','#e99170','#d65934','#9c2b14'][min(4,v.bit_length())]
     s+=f'<rect x="{x*15.85:.2f}" y="{y*16+2}" width="13" height="13" rx="2" fill="{color}"/>'
 for y in range(7):
     pts+=[f'{x*15.85+6.5:.2f},{y*16+8.5}' for x in ([0,52] if y%2==0 else [52,0])]
 path='M'+' L'.join(pts+['52,112','6.5,112','6.5,8.5'])
-s+=f'<path class="snake" d="{path}" fill="none" stroke="#58a6ff" stroke-linecap="round" stroke-width="10" pathLength="1000" stroke-dasharray="12 988"><animate attributeName="stroke-dashoffset" from="0" to="-1000" dur="26s" repeatCount="indefinite"/></path>'
+s+=f'<path class="snake" d="{path}" fill="none" stroke="#df5529" stroke-linecap="round" stroke-width="10" pathLength="1000" stroke-dasharray="12 988"><animate attributeName="stroke-dashoffset" from="0" to="-1000" dur="26s" repeatCount="indefinite"/></path>'
 (out/'activity.svg').write_text(s+'</svg>')
