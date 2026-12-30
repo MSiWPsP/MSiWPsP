@@ -1,6 +1,6 @@
 <p align="right"><b>简体中文</b> · <a href="https://github.com/MSiWPsP/MSiWPsP/blob/main/README.en.md">English</a></p>
 
-<img width="100%" src="./assets/ink-zh.jpg" alt="许城 · 南京工程学院 · 软件工程 · Java Backend &amp; AI Engineering">
+<img width="100%" src="./assets/ink-zh.jpg" alt="xc · 南京工程学院 · 软件工程 · Java Backend &amp; AI Engineering">
 
 ## 代表项目
 
@@ -39,10 +39,6 @@
 <img src="./assets/stack-zh-5.svg" width="358" alt="工程与工具 · Linux, Docker, Docker Compose, Git, GitHub, Maven, Jenkins, ELK, JMeter, IntelliJ IDEA">
 </p>
 
-## 竞赛与证书
-
-**蓝桥杯** · 省级二等奖  
-**CET-6** · 全国大学英语六级
 
 ## GitHub 活动
 
